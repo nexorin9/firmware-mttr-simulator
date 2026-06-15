@@ -1,0 +1,18 @@
+# 信息科 SLA 参数配置
+n_servers: 2          # 信息科工程师数量
+sla_days: 5           # SLA 天数
+arrival_rate: 0.3     # 事件到达率
+service_rate: 0.2     # 服务率
+
+# 多场景配置示例
+scenarios:
+  baseline:
+    n_servers: 2
+    sla_days: 5
+    arrival_rate: 0.3
+    service_rate: 0.2
+  upgraded:
+    n_servers: 3
+    sla_days: 5
+    arrival_rate: 0.3
+    service_rate: 0.2

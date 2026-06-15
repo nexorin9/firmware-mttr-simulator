@@ -1,0 +1,13 @@
+[project]
+name = "firmware-mttr-simulator"
+version = "0.1.0"
+description = "固件不兼容响应时滞仿真器"
+requires-python = ">=3.10"
+dependencies = ["simpy", "plotly", "pyyaml", "click", "pytest", "pytest-cov", "fastapi", "uvicorn"]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
